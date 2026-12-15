@@ -4,6 +4,8 @@ import { PhoneCall } from "lucide-react";
 import { siGithub, siGmail, type SimpleIcon } from "simple-icons";
 import { SITE } from "@/shared/config/site";
 
+const publicAsset = (path: string) => `${import.meta.env.BASE_URL}${path}`;
+
 const journey = [
   { n: "01", era: "The foundations", title: "Where it all began", icon: "code", color: "lavender", tags: ["Programming Basics", "Problem Solving", "OOP"], text: "My journey started with the fundamentals: learning how to think logically, break problems down, and understand the principles behind well-structured software.", detail: "Building a strong foundation in programming logic and object-oriented thinking helped me approach new technologies with confidence." },
   { n: "02", era: "Mobile development", title: "Discovering Flutter", icon: "mobile", color: "blue", tags: ["Dart", "Flutter", "UI Development"], text: "I moved into mobile development, learned Dart and Flutter, and started turning ideas into real applications.", detail: "I built several Flutter projects and explored how to create clean interfaces, reusable components, and practical app experiences." },
@@ -16,13 +18,13 @@ const journey = [
 const projects = [
   {
     id: "min-ela", name: "Min Ela", type: "Web application", category: "web", icon: "boxes", color: "mint",
-    image: "/assets/projects/min-ela/cover.png",
+    image: publicAsset("assets/projects/min-ela/cover.png"),
     images: [
-      "/assets/projects/min-ela/cover.png",
-      "/assets/projects/min-ela/moving-process.png",
-      "/assets/projects/min-ela/service-selection.png",
-      "/assets/projects/min-ela/orders.png",
-      "/assets/projects/min-ela/complete-moving.png"
+      publicAsset("assets/projects/min-ela/cover.png"),
+      publicAsset("assets/projects/min-ela/moving-process.png"),
+      publicAsset("assets/projects/min-ela/service-selection.png"),
+      publicAsset("assets/projects/min-ela/orders.png"),
+      publicAsset("assets/projects/min-ela/complete-moving.png")
     ],
     summary: "A moving and storage platform that lets customers choose furniture moving, box rental, or complete moving services and follow their booking from selection to completion.",
     role: "Frontend Developer · Customer Website",
@@ -34,14 +36,14 @@ const projects = [
   },
   {
     id: "kanbot", name: "Kanbot", type: "Web application", category: "web", icon: "kanban", color: "lavender",
-    image: "/assets/projects/kanbot/cover.png",
+    image: publicAsset("assets/projects/kanbot/cover.png"),
     images: [
-      "/assets/projects/kanbot/cover.png",
-      "/assets/projects/kanbot/backlog.png",
-      "/assets/projects/kanbot/sprint-planning.png",
-      "/assets/projects/kanbot/board.png",
-      "/assets/projects/kanbot/my-week.png",
-      "/assets/projects/kanbot/ai-assistant.png"
+      publicAsset("assets/projects/kanbot/cover.png"),
+      publicAsset("assets/projects/kanbot/backlog.png"),
+      publicAsset("assets/projects/kanbot/sprint-planning.png"),
+      publicAsset("assets/projects/kanbot/board.png"),
+      publicAsset("assets/projects/kanbot/my-week.png"),
+      publicAsset("assets/projects/kanbot/ai-assistant.png")
     ],
     summary: "An Agile project-management platform designed to help teams organize product work, plan sprints, and follow task progress.",
     role: "Frontend Developer",
@@ -53,13 +55,13 @@ const projects = [
   },
   {
     id: "hotel-staff", name: "Hotel Staff Task Management", type: "Mobile application", category: "mobile", icon: "hotel", color: "peach",
-    image: "/assets/projects/hotel-staff/cover.png",
+    image: publicAsset("assets/projects/hotel-staff/cover.png"),
     images: [
-      "/assets/projects/hotel-staff/cover.png",
-      "/assets/projects/hotel-staff/prepare-suite.png",
-      "/assets/projects/hotel-staff/department-guide.png",
-      "/assets/projects/hotel-staff/request.png",
-      "/assets/projects/hotel-staff/settings.png"
+      publicAsset("assets/projects/hotel-staff/cover.png"),
+      publicAsset("assets/projects/hotel-staff/prepare-suite.png"),
+      publicAsset("assets/projects/hotel-staff/department-guide.png"),
+      publicAsset("assets/projects/hotel-staff/request.png"),
+      publicAsset("assets/projects/hotel-staff/settings.png")
     ],
     summary: "A Flutter application that gives hotel employees one clear place to manage daily tasks, department knowledge, guest requests, and account actions.",
     role: "Flutter Developer",
@@ -196,7 +198,7 @@ export function App() {
           <motion.div className="hero-art portrait-art" aria-label="Rawan Aidi portrait" initial={reduceMotion ? false : { opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduceMotion ? 0 : .7 }}>
             <div className="portrait-backdrop" aria-hidden="true"><span /><span /><span /></div>
             <div className="portrait-frame">
-              <img src="/assets/rawan-profile.png" alt="Rawan Aidi" onError={(event) => { event.currentTarget.style.display = "none"; }} />
+              <img src={publicAsset("assets/rawan-profile.png")} alt="Rawan Aidi" onError={(event) => { event.currentTarget.style.display = "none"; }} />
               <div className="portrait-placeholder" aria-hidden="true"><span>RA</span></div>
             </div>
             <div className="portrait-sticker sticker-learning"><Icon name="book" /><span>always learning</span></div>
@@ -213,7 +215,7 @@ export function App() {
             <p>I care about interfaces that feel natural, code that stays maintainable, and applications that can grow without becoming difficult to work with. Outside the code, you'll probably find me with a coffee, a laptop, and a new thing to learn.</p>
             <div className="about-values"><span><Icon name="sparkles" /> Curious by nature</span><span><Icon name="sparkles" /> Thoughtful by design</span><span><Icon name="sparkles" /> Growing every day</span></div>
           </div>
-          <div className="about-side"><div className="polaroid"><div className="polaroid-art"><img src="/assets/coffee-coding.png" alt="Coffee beside a laptop while coding" /></div><p>small steps, meaningful progress.</p></div><span className="side-doodle"><Icon name="sparkles" /></span></div>
+          <div className="about-side"><div className="polaroid"><div className="polaroid-art"><img src={publicAsset("assets/coffee-coding.png")} alt="Coffee beside a laptop while coding" /></div><p>small steps, meaningful progress.</p></div><span className="side-doodle"><Icon name="sparkles" /></span></div>
         </section>
 
         <section className="journey section-wrap" id="journey">
