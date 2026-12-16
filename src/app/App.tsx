@@ -18,13 +18,13 @@ const journey = [
 const projects = [
   {
     id: "min-ela", name: "Min Ela", type: "Web application", category: "web", icon: "boxes", color: "mint",
-    image: publicAsset("assets/projects/min-ela/cover.png"),
+    image: publicAsset("assets/projects/min-ela/cover.avif"),
     images: [
-      publicAsset("assets/projects/min-ela/cover.png"),
-      publicAsset("assets/projects/min-ela/moving-process.png"),
-      publicAsset("assets/projects/min-ela/service-selection.png"),
-      publicAsset("assets/projects/min-ela/orders.png"),
-      publicAsset("assets/projects/min-ela/complete-moving.png")
+      publicAsset("assets/projects/min-ela/cover.avif"),
+      publicAsset("assets/projects/min-ela/moving-process.avif"),
+      publicAsset("assets/projects/min-ela/service-selection.avif"),
+      publicAsset("assets/projects/min-ela/orders.avif"),
+      publicAsset("assets/projects/min-ela/complete-moving.avif")
     ],
     summary: "A moving and storage platform that lets customers choose furniture moving, box rental, or complete moving services and follow their booking from selection to completion.",
     role: "Frontend Developer · Customer Website",
@@ -36,14 +36,14 @@ const projects = [
   },
   {
     id: "kanbot", name: "Kanbot", type: "Web application", category: "web", icon: "kanban", color: "lavender",
-    image: publicAsset("assets/projects/kanbot/cover.png"),
+    image: publicAsset("assets/projects/kanbot/cover.avif"),
     images: [
-      publicAsset("assets/projects/kanbot/cover.png"),
-      publicAsset("assets/projects/kanbot/backlog.png"),
-      publicAsset("assets/projects/kanbot/sprint-planning.png"),
-      publicAsset("assets/projects/kanbot/board.png"),
-      publicAsset("assets/projects/kanbot/my-week.png"),
-      publicAsset("assets/projects/kanbot/ai-assistant.png")
+      publicAsset("assets/projects/kanbot/cover.avif"),
+      publicAsset("assets/projects/kanbot/backlog.avif"),
+      publicAsset("assets/projects/kanbot/sprint-planning.avif"),
+      publicAsset("assets/projects/kanbot/board.avif"),
+      publicAsset("assets/projects/kanbot/my-week.avif"),
+      publicAsset("assets/projects/kanbot/ai-assistant.avif")
     ],
     summary: "An Agile project-management platform designed to help teams organize product work, plan sprints, and follow task progress.",
     role: "Frontend Developer",
@@ -55,13 +55,13 @@ const projects = [
   },
   {
     id: "hotel-staff", name: "Hotel Staff Task Management", type: "Mobile application", category: "mobile", icon: "hotel", color: "peach",
-    image: publicAsset("assets/projects/hotel-staff/cover.png"),
+    image: publicAsset("assets/projects/hotel-staff/cover.avif"),
     images: [
-      publicAsset("assets/projects/hotel-staff/cover.png"),
-      publicAsset("assets/projects/hotel-staff/prepare-suite.png"),
-      publicAsset("assets/projects/hotel-staff/department-guide.png"),
-      publicAsset("assets/projects/hotel-staff/request.png"),
-      publicAsset("assets/projects/hotel-staff/settings.png")
+      publicAsset("assets/projects/hotel-staff/cover.avif"),
+      publicAsset("assets/projects/hotel-staff/prepare-suite.avif"),
+      publicAsset("assets/projects/hotel-staff/department-guide.avif"),
+      publicAsset("assets/projects/hotel-staff/request.avif"),
+      publicAsset("assets/projects/hotel-staff/settings.avif")
     ],
     summary: "A Flutter application that gives hotel employees one clear place to manage daily tasks, department knowledge, guest requests, and account actions.",
     role: "Flutter Developer",
@@ -198,7 +198,7 @@ export function App() {
           <motion.div className="hero-art portrait-art" aria-label="Rawan Aidi portrait" initial={reduceMotion ? false : { opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: reduceMotion ? 0 : .7 }}>
             <div className="portrait-backdrop" aria-hidden="true"><span /><span /><span /></div>
             <div className="portrait-frame">
-              <img src={publicAsset("assets/rawan-profile.png")} alt="Rawan Aidi" onError={(event) => { event.currentTarget.style.display = "none"; }} />
+              <img src={publicAsset("assets/rawan-profile.avif")} alt="Rawan Aidi" onError={(event) => { event.currentTarget.style.display = "none"; }} />
               <div className="portrait-placeholder" aria-hidden="true"><span>RA</span></div>
             </div>
             <div className="portrait-sticker sticker-learning"><Icon name="book" /><span>always learning</span></div>
@@ -215,7 +215,7 @@ export function App() {
             <p>I care about interfaces that feel natural, code that stays maintainable, and applications that can grow without becoming difficult to work with. Outside the code, you'll probably find me with a coffee, a laptop, and a new thing to learn.</p>
             <div className="about-values"><span><Icon name="sparkles" /> Curious by nature</span><span><Icon name="sparkles" /> Thoughtful by design</span><span><Icon name="sparkles" /> Growing every day</span></div>
           </div>
-          <div className="about-side"><div className="polaroid"><div className="polaroid-art"><img src={publicAsset("assets/coffee-coding.png")} alt="Coffee beside a laptop while coding" /></div><p>small steps, meaningful progress.</p></div><span className="side-doodle"><Icon name="sparkles" /></span></div>
+          <div className="about-side"><div className="polaroid"><div className="polaroid-art"><img src={publicAsset("assets/coffee-coding.avif")} alt="Coffee beside a laptop while coding" /></div><p>small steps, meaningful progress.</p></div><span className="side-doodle"><Icon name="sparkles" /></span></div>
         </section>
 
         <section className="journey section-wrap" id="journey">
